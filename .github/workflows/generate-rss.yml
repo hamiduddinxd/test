@@ -2,13 +2,13 @@ name: Generate Mathabhanga RSS
 
 on:
   schedule:
-    - cron: "2-59/6 * * * *"
+    - cron: "3-59/6 * * * *"
+
+  workflow_dispatch:
 
   push:
     branches:
       - main
-
-  workflow_dispatch:
 
 permissions:
   contents: write
